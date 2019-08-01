@@ -48,3 +48,40 @@ configurations.all {
 ```
 
 Javaを利用する場合
+```
+plugins {
+    // Fat Jarを作るライブラリ
+    id 'com.github.johnrengelman.shadow' version '2.0.3'
+}
+
+group '<your group>'
+version '<version>'
+
+repositories {
+    mavenCentral()
+
+    // リポジトリ
+    maven {
+        url "https://hiroki19990625.github.io/maven-repo/"
+    }
+}
+
+dependencies {
+    // 依存関係に登録
+    implementation "jp.katana:katana:1.0-SNAPSHOT"
+}
+
+// メインクラスの設定
+jar {
+    manifest {
+        attributes 'Main-Class': '<main class>'
+    }
+}
+
+// キャッシュを無効化
+configurations.all {
+    resolutionStrategy {
+        cacheChangingModulesFor 0, 'seconds'
+    }
+}
+```
