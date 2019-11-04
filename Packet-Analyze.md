@@ -227,3 +227,150 @@ TODO
 * 8Byte
 * UVarInt - StringLength
 * ByteArray - StringBody
+
+## RESOURCE_PACK_CHUNK_REQUEST_PACKET 
+* UVarInt - StringLength
+* ByteArray - StringBody
+* 4Byte
+
+## SUB_CLIENT_LOGIN_PACKET 
+* UVarInt - StringLength
+* ByteArray - StringBody
+
+## NETWORK_STACK_LATENCY_PACKET 
+* 8Byte
+* Byte
+
+## SCRIPT_CUSTOM_EVENT_PACKET 
+* UVarInt - StringLength
+* ByteArray - StringBody
+* UVarInt - StringLength
+* ByteArray - StringBody
+
+## CLIENT_CACHE_STATUS_PACKET 
+* Byte
+
+## ON_SCREEN_TEXTURE_ANIMATION_PACKET 
+* 4Byte
+
+## MAP_CREATE_LOCKED_COPY_PACKET
+* UVarLong
+* UVarLong
+
+## STRUCTURE_BLOCK_UPDATE_PACKET 
+* UVarInt
+* UVarInt
+* UVarInt
+* StructureSettings
+* Byte
+
+## STRUCTURE_TEMPLATE_DATA_EXPORT_REQUEST 
+* UVarInt - StringLength
+* ByteArray - StringBody
+* Byte
+* Byte
+* or
+* Byte
+* CompoundTag
+* Byte
+
+## STRUCTURE_TEMPLATE_DATA_EXPORT_RESPONSE
+* UVarInt - StringLength
+* ByteArray - StringBody
+* UVarInt
+* UVarInt
+* UVarInt
+* StructureSettings
+* Byte
+
+## UPDATE_BLOCK_PROPERTIES 
+* CompoundTag
+
+## UPDATE_SOFT_ENUM_PACKET 
+* UVarInt - StringLength
+* ByteArray - StringBody
+* UVarInt - Length
+{
+Byte, ?
+}
+
+## UPDATE_BLOCK_PACKET
+* UVarInt
+* UVarInt
+* UVarInt
+* UVarInt
+* UVarInt
+* UVarInt
+
+# UPDATE_BLOCK_SYNCED_PACKET
+* UVarInt
+* UVarInt
+* UVarInt
+* UVarInt
+* UVarInt
+* UVarInt
+* UVarLong
+* UVarLong
+
+## CLIENT_CACHE_BLOB_STATUS_PACKET 
+* UVarInt - Length
+* UVarInt - Length
+{
+8Byte
+}
+{
+8Byte
+}
+
+## CLIENT_CACHE_MISS_RESPONSE_PACKET 
+* TODO
+
+## EDUCATION_SETTINGS_PACKET 
+* UVarInt - StringLength
+* ByteArray - StringBody
+* Byte
+
+## EMOTE_PACKET 
+* UVarLong
+* UVarInt - StringLength
+* ByteArray - StringBody
+* Byte
+
+## MULTIPLAYER_SETTINGS_PACKET 
+* UVarInt
+
+## SETTINGS_COMMAND_PACKET 
+* UVarInt - StringLength
+* ByteArray - StringBody
+* Byte
+
+## ANVIL_DAMAGE_PACKET 
+* Byte
+* UVarInt
+* UVarInt
+* UVarInt
+
+## COMPLETED_USING_ITEM_PACKET 
+* 2Byte
+* 4Byte
+
+## NETWORK_SETTINGS_PACKET 
+* 2Byte
+
+## PLAYER_AUTH_INPUT_PACKET 
+* 4Byte
+* 4Byte
+* 4Byte
+* 4Byte
+* 4Byte
+* 4Byte
+* 4Byte
+* 4Byte
+* UVarLong
+* UVarInt
+* UVarInt
+* if (4?)
+* 4Byte
+* 4Byte
+* 4Byte
+* endif
