@@ -374,3 +374,23 @@ Byte, ?
 * 4Byte
 * 4Byte
 * endif
+
+## StructureSettings
+* UVarInt - StringLength
+* ByteArray - StringBody
+* Byte
+* Byte
+* UVarInt
+* UVarInt
+* UVarInt
+* UVarInt
+* UVarInt
+* UVarInt
+* UVarLong
+* Byte
+* Byte
+* 4Byte
+* 4Byte
+* 4Byte
+* 4Byte
+* 4Byte
