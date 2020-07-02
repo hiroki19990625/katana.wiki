@@ -22,7 +22,9 @@ dependencies {
     implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk8"
 
     // 依存関係に登録
-    implementation "jp.katana:katana:1.0-SNAPSHOT"
+    implementation "jp.katana.server:katana-server:1.0-SNAPSHOT"
+    implementation "jp.katana.nbt:katana-nbt:1.0-SNAPSHOT"
+    implementation "jp.katana.math:katana-math:1.0-SNAPSHOT"
 }
 
 // メインクラスの設定
